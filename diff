@@ -1,0 +1,187 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicago → Colorado Camping Trip (June 14–21)</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      padding: 24px;
+      background: linear-gradient(135deg, #16a34a, #0ea5e9);
+      color: #022c22;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 1.1rem;
+    }
+    main {
+      padding: 24px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    section {
+      margin-bottom: 40px;
+      background: #020617;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+    h2 {
+      margin-top: 0;
+      color: #22c55e;
+    }
+    .day {
+      border-left: 4px solid #22c55e;
+      padding-left: 12px;
+      margin-bottom: 16px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .checklist {
+      columns: 2;
+    }
+    .checklist label {
+      display: block;
+      margin-bottom: 6px;
+      cursor: pointer;
+    }
+    iframe {
+      width: 100%;
+      height: 450px;
+      border: none;
+      border-radius: 12px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .checklist {
+        columns: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🏕️ Chicago → Colorado Camping Road Trip</h1>
+    <p>June 14–21 • 4 People • Drive + Camp • Outdoor Dream Trip</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>🗓️ Day‑by‑Day Itinerary</h2>
+
+      <div class="day">
+        <strong>Day 1 – June 14:</strong> Chicago → Nebraska/Kansas<br />
+        <ul>
+          <li>Long drive west (I‑80)</li>
+          <li>Camp at a state park</li>
+          <li>Stretch, cook dinner, sleep</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 2 – June 15:</strong> Arrive Colorado (Rocky Mountain NP)<br />
+        <ul>
+          <li>Set up camp near Estes Park</li>
+          <li>Short hike + sunset views</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 3 – June 16:</strong> Rocky Mountain National Park<br />
+        <ul>
+          <li>Bear Lake / Alberta Falls</li>
+          <li>Trail Ridge Road scenic drive</li>
+          <li>Wildlife + stargazing</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 4 – June 17:</strong> Great Sand Dunes NP<br />
+        <ul>
+          <li>Drive south</li>
+          <li>Climb dunes, Medano Creek</li>
+          <li>Camp at Piñon Flats</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 5 – June 18:</strong> San Luis Valley / Dispersed Camping<br />
+        <ul>
+          <li>Explore valley + mountain views</li>
+          <li>Optional hot springs</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 6 – June 19:</strong> Black Canyon of the Gunnison<br />
+        <ul>
+          <li>Rim hikes</li>
+          <li>Sunset at Gunnison Point</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 7 – June 20:</strong> Start Drive Back East<br />
+        <ul>
+          <li>Camp halfway (Plains)</li>
+        </ul>
+      </div>
+
+      <div class="day">
+        <strong>Day 8 – June 21:</strong> Return to Chicago</div>
+    </section>
+
+    <section>
+      <h2>🎒 Minimalist Packing Checklist</h2>
+      <div class="checklist">
+        <label><input type="checkbox" /> Tent</label>
+        <label><input type="checkbox" /> Sleeping bag</label>
+        <label><input type="checkbox" /> Sleeping pad</label>
+        <label><input type="checkbox" /> Pillow</label>
+        <label><input type="checkbox" /> Camp stove + fuel</label>
+        <label><input type="checkbox" /> Cookware</label>
+        <label><input type="checkbox" /> Cooler</label>
+        <label><input type="checkbox" /> Water jugs</label>
+        <label><input type="checkbox" /> Reusable bottles</label>
+        <label><input type="checkbox" /> Headlamp/flashlight</label>
+        <label><input type="checkbox" /> First aid kit</label>
+        <label><input type="checkbox" /> Sunscreen + bug spray</label>
+        <label><input type="checkbox" /> Warm layers</label>
+        <label><input type="checkbox" /> Rain jacket</label>
+        <label><input type="checkbox" /> Hiking shoes</label>
+        <label><input type="checkbox" /> Camp chairs (optional)</label>
+      </div>
+    </section>
+
+    <section>
+      <h2>🗺️ Route Map</h2>
+      <iframe src="https://www.google.com/maps/d/embed?mid=1ZV4xK5W0XzU8H5kzF7nM1yXz1xk"></iframe>
+      <p style="margin-top:10px;color:#94a3b8;">Chicago → Rocky Mountains → Great Sand Dunes → Black Canyon → Return</p>
+    </section>
+  </main>
+
+  <footer>
+    Built for sharing with the crew • Copy this file or host it anywhere
+  </footer>
+</body>
+</html>
